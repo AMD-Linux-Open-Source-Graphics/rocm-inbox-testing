@@ -13,8 +13,3 @@ discover:
   how: fmf
   test:
     - rocrand/selftest
-
-prepare:
-  - how: install
-    package:
-      - rocrand-test

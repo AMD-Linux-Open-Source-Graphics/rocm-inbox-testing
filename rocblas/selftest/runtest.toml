@@ -14,6 +14,6 @@ test_binaries = ["rocblas-test"]
 
 [fedora]
 test_package_name = "rocblas-test"
-test_debug_package_names = ["rocblas-tests-debuginfo", "rocblas-debuginfo", "rocm-runtime-debuginfo", "rocm-comgr-debuginfo", "rocm-hip-debuginfo"]
+test_debug_package_names = ["rocblas-test-debuginfo", "rocblas-debuginfo", "rocm-runtime-debuginfo", "rocm-comgr-debuginfo", "rocm-hip-debuginfo"]
 test_binary_path = "/usr/bin/"
 test_binaries = ["rocblas-test"]

@@ -1,1 +1,2 @@
 enable_file_output = true
+disable_debug = true

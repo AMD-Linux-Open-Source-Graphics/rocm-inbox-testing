@@ -5,7 +5,7 @@
 
 name = "rocFFT"
 supported_isas = [1201]
-extra_args = []
+extra_args = ["--smoketest"]
 
 [ubuntu]
 test_package_name = "librocfft0-tests"
@@ -15,6 +15,6 @@ test_binaries = ["rocfft-test"]
 
 [fedora]
 test_package_name = "rocfft-test"
-test_debug_package_names = ["rocfft-test-debuginfo", "rocfft-debuginfo", "rocm-runtime-debuginfo", "rocm-comgr-debuginfo", "rocm-hip-debuginfo"]
+test_debug_package_names = ["rocfft-tests-debuginfo", "rocfft-debuginfo", "rocm-runtime-debuginfo", "rocm-comgr-debuginfo", "rocm-hip-debuginfo"]
 test_binary_path = "/usr/bin/"
 test_binaries = ["rocfft-test"]

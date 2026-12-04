@@ -1,0 +1,14 @@
+# Copyright Advanced Micro Devices, Inc.
+#
+# SPDX-License-Identifier: MIT
+
+summary: complete upstream test suite for rocblas
+test: testrig check && testrig run
+framework: shell
+duration: 7h
+contact: Tim Flink <Tim.Flink@amd.com>
+tag:
+  - rocblas
+  - upstream
+  - quicktest
+

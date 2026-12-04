@@ -4,7 +4,7 @@
 
 name = "rocSOLVER"
 supported_isas = [1201]
-extra_args = []
+extra_args = ["--gtest_filter=checkin_*"]
 
 [ubuntu]
 test_package_name = "librocsolver0-tests"

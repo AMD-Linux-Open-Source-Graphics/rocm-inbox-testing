@@ -2,10 +2,10 @@
 #
 # SPDX-License-Identifier: MIT
 
-summary: upstream test suite for rocsolver
+summary: quick upstream test suite for rocsolver
 test: testrig check && testrig run
 framework: shell
-duration: 4h
+duration: 15m
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - rocsolver

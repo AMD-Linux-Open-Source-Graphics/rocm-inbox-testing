@@ -4,7 +4,7 @@
 
 name = "hipFFT"
 supported_isas = [1201]
-extra_args = []
+extra_args = ["--smoketest"]
 
 [ubuntu]
 test_package_name = "libhipfft0-tests"

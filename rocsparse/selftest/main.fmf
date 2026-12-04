@@ -2,10 +2,10 @@
 #
 # SPDX-License-Identifier: MIT
 
-summary: upstream test suite for rocsparse
+summary: quick upstream test suite for rocsparse
 test: testrig check && testrig run
 framework: shell
-duration: 5h
+duration: 15m
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - rocsparse

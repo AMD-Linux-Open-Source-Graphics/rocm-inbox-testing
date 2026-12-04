@@ -2,13 +2,11 @@
 #
 # SPDX-License-Identifier: MIT
 
-summary: upstream test suite for hipfft
+summary: upstream smoketest suite for hipfft
 test: testrig check && testrig run
 framework: shell
-duration: 6h
+duration: 15m
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
-  - hipfft
-  - upstream
-  - selftest
+  - smoketest
 

@@ -3,11 +3,13 @@
 #
 # SPDX-License-Identifier: MIT
 
-summary: smoketest rocfft
-test: testrig check && testrig run --no-debug
+summary: upstream test suite for rocfft
+test: testrig check && testrig run
 framework: shell
-duration: 20m
+duration: 6h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
-  - smoketest
+  - rocfft
+  - upstream
+  - selftest
 

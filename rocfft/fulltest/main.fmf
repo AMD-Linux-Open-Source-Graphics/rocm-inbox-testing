@@ -11,5 +11,5 @@ contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - rocfft
   - upstream
-  - selftest
+  - fulltest
 

@@ -10,5 +10,5 @@ contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - rocsparse
   - upstream
-  - selftest
+  - fulltest
 

@@ -5,7 +5,7 @@
 summary: upstream test suite for hiprand
 test: testrig check && testrig run
 framework: shell
-duration: 4h
+duration: 2h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - hiprand

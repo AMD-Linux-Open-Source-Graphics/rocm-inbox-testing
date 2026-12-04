@@ -5,7 +5,7 @@
 summary: upstream test suite for rocblas
 test: testrig check && testrig run
 framework: shell
-duration: 15m
+duration: 2h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - rocblas

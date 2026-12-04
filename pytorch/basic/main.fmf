@@ -5,7 +5,7 @@
 summary: basic pytorch tests
 test: testrig check && testrig run
 framework: shell
-duration: 1h
+duration: 2h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - pytorch

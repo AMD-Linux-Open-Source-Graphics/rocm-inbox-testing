@@ -7,7 +7,7 @@ test: testrig check && testrig run
 framework: shell
 #check:
 #  - how: coredump
-duration: 4h
+duration: 2h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - hipblas

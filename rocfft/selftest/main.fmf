@@ -6,7 +6,7 @@
 summary: quick upstream test for rocfft
 test: testrig check && testrig run --no-debug
 framework: shell
-duration: 15m
+duration: 2h
 contact: Tim Flink <Tim.Flink@amd.com>
 tag:
   - smoketest
